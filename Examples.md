@@ -8,8 +8,7 @@ unbound:
   server:
     username: unbound
     # listen on all interfaces on port 853, answer queries from the local subnet.
-    interface: 0.0.0.0@853
-    interface: ::0@853
+    interface: [0.0.0.0@853, '::0@853']
     ssl_service_key: "<path_to_private_key>"
     ssl_service_pem: "<path_to_certifcate_file>"
     ssl_port: 853
@@ -31,5 +30,5 @@ Refer to https://dnsprivacy.org/wiki/display/DP/Using+Unbound+as+a+DNS+Privacy+s
 /group_vars/all/configs:
 
 ```
-
+coming soon
 ```
