@@ -9,8 +9,9 @@ unbound:
     username: unbound
     # listen on all interfaces on port 853, answer queries from the local subnet.
     interface: [0.0.0.0@853, '::0@853']
-    ssl_service_key: "<path_to_private_key>"
-    ssl_service_pem: "<path_to_certifcate_file>"
+    access-control: 0.0.0.0/0 allow # This is for an open resolver. Change to your needs.
+    ssl_service_key: "private.key"
+    ssl_service_pem: "certificate.pem"
     ssl_port: 853
     # Listen on UDP but still issues queries upstream over UDP.
     # Only available in 1.6.7 and later
