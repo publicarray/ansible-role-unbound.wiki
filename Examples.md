@@ -13,6 +13,7 @@ unbound:
     ssl_service_key: "private.key"
     ssl_service_pem: "certificate.pem"
     ssl_port: 853
+    incoming_num_tcp: 100 # Number of simultaneous incoming TCP connections per thread to allow
     # Listen on UDP but still issues queries upstream over UDP.
     # Only available in 1.6.7 and later
     udp_upstream_without_downstream: yes
