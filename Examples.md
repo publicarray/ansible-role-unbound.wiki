@@ -26,7 +26,7 @@ unbound:
 
 Refer to https://dnsprivacy.org/wiki/display/DP/Using+Unbound+as+a+DNS+Privacy+server for more information
 
-
+<!--
 ## DNSCrypt
 
 /group_vars/all/configs:
@@ -34,3 +34,4 @@ Refer to https://dnsprivacy.org/wiki/display/DP/Using+Unbound+as+a+DNS+Privacy+s
 ```
 coming soon
 ```
+-->
