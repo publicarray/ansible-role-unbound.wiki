@@ -3,7 +3,7 @@
 
 /group_vars/all/configs:
 
-```cfg
+```yml
 unbound:
   server:
     username: unbound
