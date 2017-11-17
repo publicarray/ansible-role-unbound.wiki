@@ -1,6 +1,7 @@
 # Contents
- * [Unbound as a DNS resolver](Unbound-as-a-DNS-resolver)
-   * [DNS-over-TLS](DNS-over-TLS)
+ * [Notes](#notes)
+ * [Unbound as a DNS resolver](#unbound-as-a-dns-resolver)
+   * [DNS-over-TLS](#dns-over-tls)
 
 # Notes
 
