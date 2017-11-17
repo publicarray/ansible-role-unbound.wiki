@@ -56,8 +56,10 @@ unbound:
     prefetch: yes
   forward-zone:                          # https://gist.github.com/roge-/e7d926a3b3551a0f3769 https://gist.github.com/kometchtech/8c1b91ec427b264fbe97
     name: "."                            # https://public-dns.info/
-    - forward-addr: 9.9.9.9              # Quad9(https://www.quad9.net/) - blocklist - 2620:fe::fe
-    - forward-addr: 9.9.9.10             # Quad9(https://www.quad9.net/) - no blocklist - 2620:fe::10
+    - forward-addr: 9.9.9.9              # Quad9(https://www.quad9.net/) - blocklist
+    - forward-addr: 2620:fe::fe          # Quad9(https://www.quad9.net/) - blocklist
+    - forward-addr: 9.9.9.10             # Quad9(https://www.quad9.net/) - no blocklist
+    - forward-addr: 2620:fe::10          # Quad9(https://www.quad9.net/) - no blocklist
     - forward-addr: 8.8.4.4              # Google(https://developers.google.com/speed/public-dns/)
     - forward-addr: 8.8.8.8              # Google(https://developers.google.com/speed/public-dns/)
     - forward-addr: 2001:4860:4860::8888 # Google(https://developers.google.com/speed/public-dns/)
