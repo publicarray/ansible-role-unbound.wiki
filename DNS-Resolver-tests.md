@@ -1,0 +1,15 @@
+
+## DNS cache poisoning
+https://www.grc.com/dns/dns.htm
+https://www.dns-oarc.net/oarc/services/dnsentropy
+https://www.cyberciti.biz/faq/dns-cache-poisoning-test/
+
+## DNSSEC
+https://www.grc.com/dns/dns.htm
+https://dnssec.vs.uni-due.de
+http://0skar.cz/dns/en/
+https://rootcanary.org/test.html
+
+## Other
+https://www.dns-oarc.net/oarc/services/replysizetest
+http://www.openresolver.com
