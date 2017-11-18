@@ -1,6 +1,6 @@
 # Contents
  * [Notes](#notes)
- * [Unbound as an open DNS resolver](#unbound-as-an-open-dns-resolver)
+ * [Unbound as a recursive DNS resolver](#unbound-as-a-recursive-dns-resolver)
    * [DNS-over-TLS](#dns-over-tls)
  * [Unbound as a local DNS cache](#unbound-as-a-local-dns-cache)
 
@@ -10,7 +10,7 @@ The examples assume that the [default variables](https://github.com/publicarray/
 
 I recommend setting the common variables in a `/group_vars/all` file and in `/group_vars/<your-group name>` for your specific group variables. For more details: [Ansible best practices](http://docs.ansible.com/ansible/latest/playbooks_best_practices.html#group-and-host-variables). Another tip, you can create multiple files in `/group_vars/all` e.g. `/group_vars/all/configs` and `/group_vars/all/secrets`.
 
-# Unbound as an open DNS resolver
+# Unbound as a recursive DNS resolver
 
 ## DNS-over-TLS
 
