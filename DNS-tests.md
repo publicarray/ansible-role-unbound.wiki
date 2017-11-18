@@ -1,4 +1,4 @@
-# Resolver
+# Recursive
 
 ## DNS cache poisoning
 
