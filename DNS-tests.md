@@ -1,3 +1,4 @@
+# Resolver
 
 ## DNS cache poisoning
 
@@ -24,3 +25,25 @@ http://www.dnssec-failed.org/ This website should not resolve
 https://www.dns-oarc.net/oarc/services/replysizetest
 
 http://www.openresolver.com
+
+# Authoritative
+
+## Reports
+
+http://dnscheck.pingdom.com/
+
+https://intodns.com/
+
+http://viewdns.info/dnsreport/
+
+https://mxtoolbox.com/dnscheck.aspx
+
+## DNSSEC
+
+https://dnssec-debugger.verisignlabs.com/
+
+http://dnsviz.net/
+
+## Propagation check
+
+https://dnschecker.org/
