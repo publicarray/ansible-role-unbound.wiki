@@ -6,7 +6,11 @@ https://www.grc.com/dns/dns.htm
 
 https://www.dns-oarc.net/oarc/services/dnsentropy
 
-https://www.cyberciti.biz/faq/dns-cache-poisoning-test/
+```bash
+dig +short porttest.dns-oarc.net TXT
+dig +short @<DNS Server IP> porttest.dns-oarc.net TXT
+dig +short @127.0.0.1 porttest.dns-oarc.net TXT
+```
 
 ## DNSSEC
 
