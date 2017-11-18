@@ -40,6 +40,8 @@ https://intodns.com/
 
 http://viewdns.info/dnsreport/
 
+https://www.dnssy.com/
+
 https://mxtoolbox.com/dnscheck.aspx
 
 ## DNSSEC
