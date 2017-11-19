@@ -12,6 +12,61 @@ I recommend setting the common variables in a `/group_vars/all` file and in `/gr
 
 # Unbound as a recursive DNS resolver
 
+## My Recommendation in all open recursive servers
+
+```yml
+unbound:
+  server:
+    hide_identity: yes
+    hide_version: yes
+    minimal_responses: yes
+    prefetch: yes
+    prefetch_key: yes
+    qname_minimisation: yes # only available in newer unbound versions
+    
+    # Don't send local queries out further, send NXDOMAIN instead, protect bad configured clients
+    # valid TLDs https://www.iana.org/domains/root/db
+    # popular undelegated TLDs hitting L-root http://stats.dns.icann.org/hedgehog/
+    # ^ http://mm.icann.org/pipermail/gnso-newgtld-wg-wt4/2017-May/000070.html
+    local_zone:
+      - example. static # reserved
+      - invalid. static # reserved
+      - local. static # reserved
+      - localhost. static # reserved
+      - onion. static # Tor Project
+      - test. static # reserved
+      - i2p. static # I2P Anonymous Network
+      - glue. static # OpenNIC - disable if you support OpenNIC 
+      - home. static 
+      - zghjccbob3n0. static
+      - dhcp. static
+      - lan. static
+      - localdomain. static
+      - ip. static
+      - internal. static
+      - openstacklocal. static
+      - dlink. static
+      - gw==. static
+      - gateway. static
+      - corp. static
+      - workgroup. static
+      - belkin. static
+      - davolink. static
+      - z. static
+    # These are addresses on your private network, 
+    # and are not allowed to be returned for public internet names.
+    # Turning on 127.0.0.0/8 would hinder many spam blocklists
+    # as they use that. Adding ::ffff:0:0/96 stops IPv4-mapped
+    # IPv6 addresses from bypassing the filter.
+    private_address:
+      - 10.0.0.0/8 # private networks (RFC 1918)
+      - 172.16.0.0/12
+      - 192.168.0.0/16
+      - 169.254.0.0/16 # link-local network (RFC 3927)
+      - fd00::/8
+      - fe80::/10
+```
+
 ## DNS-over-TLS
 
 ```yml
