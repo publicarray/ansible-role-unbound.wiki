@@ -81,8 +81,7 @@ unbound:
     ## harden_short_bufsize: yes # if suffering from DDoS this might reduce it, rejects queries
     ## harden_large_queries: yes # if suffering from DDoS this might reduce it, rejects queries
     ## ip_ratelimit: 100 # experimental - drop queries if X queries per second (qps) per ip is reached. useful for mitigating amplification attacks.
-    ## ratelimit: 1000 # experimental - ratelimit queries send to nameservers, in qps, stops overloading a single
- server
+    ## ratelimit: 1000 # experimental - ratelimit queries send to nameservers, in qps, stops overloading a single server
     ## ratelimit-for-domain: example.com 10 # ratelimit for a single domain
     ## ratelimit-below-domain: example.com 10 # ratelimit for subdomains
 
