@@ -22,11 +22,14 @@ unbound:
   server:
     hide_identity: yes
     hide_version: yes
+    hide-trustanchor: yes # only available in later versions
     minimal_responses: yes
     prefetch: yes
     prefetch_key: yes
     qname_minimisation: yes # only available in newer unbound versions
-    
+    # so-reuseport: yes # if kernel supports it
+    # so-rcvbuf: 4m # increase receive UDP buffer
+    # so-sndbuf: 4m # increase send UDP buffer
     # Don't send local queries out further, send NXDOMAIN instead, protect bad configured clients
     # valid TLDs https://www.iana.org/domains/root/db
     # popular undelegated TLDs hitting L-root http://stats.dns.icann.org/hedgehog/
@@ -71,11 +74,15 @@ unbound:
     ## Performance
     # outgoing_range: 8192 # modify to suit
     # num_queries_per_thread: 4096 # modify to suit
+    # outgoing_num_tcp: 100 # modify to suit
+    # incoming_num_tcp: 100 # modify to suit
     # cache_min_ttl: 300 # modify to suit
     # infra_cache_numhosts: 50000 # modify to suit
+    # edns-buffer-size: 4096 # only modify if you have fragmentation reassembly problems
     ### Security options - please read the documentation first -> https://unbound.net/documentation/unbound.conf.html
     ## unwanted_reply_threshold: 10000000 # try to clear poisoned cache, clears the rrset and message caches
     ## use_caps_for_id: yes # experimental - add more randomness, some servers don't handle this properly resulting in SERVFAIL
+    ## caps-whitelist: # domain whitelist for dns-0x20
     ## harden_below_nxdomain: yes # stricter DNSSEC, may result in more validation failures
     ## harden_algo_downgrade: yes # stricter DNSSEC, may result in more validation failures
     ## harden_short_bufsize: yes # if suffering from DDoS this might reduce it, rejects queries
