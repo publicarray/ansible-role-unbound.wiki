@@ -1,6 +1,7 @@
 # Contents
  * [Notes](#notes)
  * [Unbound as a recursive DNS resolver](#unbound-as-a-recursive-dns-resolver)
+   * [My Recommendation for open recursive servers](#My-Recommendation-for-open-recursive-servers)
    * [DNS-over-TLS](#dns-over-tls)
  * [Unbound as a local DNS cache](#unbound-as-a-local-dns-cache)
 
@@ -12,7 +13,7 @@ I recommend setting the common variables in a `/group_vars/all` file and in `/gr
 
 # Unbound as a recursive DNS resolver
 
-## My Recommendation in all open recursive servers
+## My Recommendation for open recursive servers
 
 ```yml
 unbound:
