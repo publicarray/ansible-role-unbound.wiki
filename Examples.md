@@ -66,18 +66,24 @@ unbound:
       - 169.254.0.0/16 # link-local network (RFC 3927)
       - fd00::/8
       - fe80::/10
-   # outgoing_range: 8192 # modify to suit
-   # num_queries_per_thread: 4096 # modify to suit
-   # cache_min_ttl: 300 # modify to suit
-   # infra_cache_numhosts: 50000 # modify to suit
-   # unwanted_reply_threshold: 10000000 # try to clear poisoned cache, clears the rrset and message caches
-   ### Security
-   ## use_caps_for_id: yes # experimental - add more randomness, some servers don't handle this properly resulting in SERVFAIL
-   ## harden_below_nxdomain: yes # stricter DNSSEC, may result in more validation failures
-   ## harden_algo_downgrade: yes # stricter DNSSEC, may result in more validation failures
-   ## harden_short_bufsize: yes # if suffering from DDoS this might reduce it, rejects queries
-   ## harden_large_queries: yes # if suffering from DDoS this might reduce it, rejects queries
-   ## ip_ratelimit: 100 # experimental - drop queries if X queries per second per ip is reached. useful for mitigating amplification attacks.
+    ## Performance
+    # outgoing_range: 8192 # modify to suit
+    # num_queries_per_thread: 4096 # modify to suit
+    # cache_min_ttl: 300 # modify to suit
+    # infra_cache_numhosts: 50000 # modify to suit
+    ### Security options - please read the documentation first -> https://unbound.net/documentation/unbound.conf.html
+    ## unwanted_reply_threshold: 10000000 # try to clear poisoned cache, clears the rrset and message caches
+    ## use_caps_for_id: yes # experimental - add more randomness, some servers don't handle this properly resulting in SERVFAIL
+    ## harden_below_nxdomain: yes # stricter DNSSEC, may result in more validation failures
+    ## harden_algo_downgrade: yes # stricter DNSSEC, may result in more validation failures
+    ## harden_short_bufsize: yes # if suffering from DDoS this might reduce it, rejects queries
+    ## harden_large_queries: yes # if suffering from DDoS this might reduce it, rejects queries
+    ## ip_ratelimit: 100 # experimental - drop queries if X queries per second (qps) per ip is reached. useful for mitigating amplification attacks.
+    ## ratelimit: 1000 # experimental - ratelimit queries send to nameservers, in qps, stops overloading a single
+ server
+    ## ratelimit-for-domain: example.com 10 # ratelimit for a single domain
+    ## ratelimit-below-domain: example.com 10 # ratelimit for subdomains
+
 ```
 
 ## DNS-over-TLS
