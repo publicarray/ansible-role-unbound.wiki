@@ -16,6 +16,8 @@ I recommend setting the common variables in a `/group_vars/all` file and in `/gr
 ## My Recommendation for open recursive servers
 
 ```yml
+unbound_optimise: true
+unbound_optimise_memory: 80 # modify to suit
 unbound:
   server:
     hide_identity: yes
