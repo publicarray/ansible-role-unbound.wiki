@@ -12,3 +12,6 @@ Welcome to the ansible-role-unbound wiki!
 
 [DNS Protocol - http://www.networksorcery.com/enp/protocol/dns.htm](http://www.networksorcery.com/enp/protocol/dns.htm)
 
+[https://www.dns-oarc.net - https://www.dns-oarc.net/](https://www.dns-oarc.net/)
+
+[Dns-Operations Maillist](https://lists.dns-oarc.net/mailman/listinfo/dns-operations)
