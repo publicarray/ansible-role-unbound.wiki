@@ -30,6 +30,20 @@ https://www.dns-oarc.net/oarc/services/replysizetest
 
 http://www.openresolver.com
 
+
+### EDNS Client-Subnet test
+
+The first ip is that of the DNS Server, the second is the client-subnet if present.
+
+```
+$ dig +short TXT o-o.myaddr.l.google.com @127.0.0.1
+"45.76.113.31"
+
+$ dig +short TXT o-o.myaddr.l.google.com @8.8.8.8
+"74.125.41.12"
+"edns0-client-subnet **I removed my public ip**/32"
+```
+
 # Authoritative
 
 ## Reports
