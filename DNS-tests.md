@@ -33,7 +33,7 @@ https://www.dns-oarc.net/oarc/services/replysizetest
 
 http://www.openresolver.com
 
-
+<!--
 ### EDNS Client-Subnet test
 
 The first ip is that of the DNS Server, the second is the client-subnet if present.
@@ -45,8 +45,12 @@ $ dig +short TXT o-o.myaddr.l.google.com @127.0.0.1
 $ dig +short TXT o-o.myaddr.l.google.com @8.8.8.8
 "74.125.41.12"
 "edns0-client-subnet **I removed my public ip**/32"
-```
 
+#dig with subnet support.
+$dig +subnet=1.0.0.0 +short TXT o-o.myaddr.l.google.com @8.8.8.8
+#todo
+```
+-->
 # Authoritative
 
 ## Reports
@@ -70,3 +74,5 @@ http://dnsviz.net/
 ## Propagation check
 
 https://dnschecker.org/
+
+https://tools.keycdn.com/dig
