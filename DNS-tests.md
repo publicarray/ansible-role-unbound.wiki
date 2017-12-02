@@ -7,9 +7,12 @@ https://www.grc.com/dns/dns.htm
 https://www.dns-oarc.net/oarc/services/dnsentropy
 
 ```bash
-dig +short porttest.dns-oarc.net TXT
-dig +short @<DNS Server IP> porttest.dns-oarc.net TXT
-dig +short @127.0.0.1 porttest.dns-oarc.net TXT
+$ dig +short porttest.dns-oarc.net TXT
+porttest.y.x.w.v.u.t.s.r.q.p.o.n.m.l.k.j.i.h.g.f.e.d.c.b.a.pt.dns-oarc.net.
+"45.76.113.31 is GREAT: 100 queries in 5.2 seconds from 100 ports with std dev 16846"
+
+$ dig +short @<DNS Server IP> porttest.dns-oarc.net TXT
+$ dig +short @127.0.0.1 porttest.dns-oarc.net TXT
 ```
 
 ## DNSSEC
@@ -35,7 +38,7 @@ http://www.openresolver.com
 
 The first ip is that of the DNS Server, the second is the client-subnet if present.
 
-```
+```bash
 $ dig +short TXT o-o.myaddr.l.google.com @127.0.0.1
 "45.76.113.31"
 
