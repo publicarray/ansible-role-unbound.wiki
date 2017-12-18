@@ -11,7 +11,7 @@ Welcome to the ansible-role-unbound wiki!
 
 [Unbound Documentation - https://unbound.nlnetlabs.nl/documentation/index.html](https://unbound.nlnetlabs.nl/documentation/index.html)
 
-[howdns.works comic](https://howdns.works/)
+[howdns.works comic - https://howdns.works](https://howdns.works/)
 
 [DNS Parameters - https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml](https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml)
 
