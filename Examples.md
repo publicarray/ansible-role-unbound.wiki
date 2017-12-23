@@ -97,6 +97,8 @@ unbound:
 ## DNS-over-TLS
 
 ```yml
+unbound_tls_domain: example.com
+unbound_tls_cert_provider: selfsigned
 unbound:
   server:
     # listen on all interfaces on port 853, answer queries from the local subnet.
