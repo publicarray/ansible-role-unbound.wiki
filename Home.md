@@ -30,3 +30,5 @@ DNS Info from #dns on [freenode](https://freenode.net/) - [https://dns-channel.g
 DNS Resources - [https://www.statdns.com/resources/](https://www.statdns.com/resources/)
 
 DNS Performance Tools - [http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/](http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/)
+
+Fusl's Looking Glass [https://mtr.sh/](https://mtr.sh/)
