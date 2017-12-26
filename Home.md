@@ -17,14 +17,14 @@ Welcome to the ansible-role-unbound wiki!
 
 [DNS Protocol - http://www.networksorcery.com/enp/protocol/dns.htm](http://www.networksorcery.com/enp/protocol/dns.htm)
 
-[dns-oarc.net - https://www.dns-oarc.net/](https://www.dns-oarc.net/)
+[The DNS Operations, Analysis and Research Center - https://www.dns-oarc.net/](https://www.dns-oarc.net/)
 
 [Dns-Operations Maillist](https://lists.dns-oarc.net/mailman/listinfo/dns-operations)
 
-[OpenNIC - https://www.opennic.org/](https://www.opennic.org/)
+[OpenNIC (an alternative Root) - https://www.opennic.org/](https://www.opennic.org/)
 
-[DNS resources (dns-channel.info) - https://dns-channel.github.io/](https://dns-channel.github.io/)
+[DNS info from #dns on freenode (dns-channel.info) - https://dns-channel.github.io/](https://dns-channel.github.io/)
 
 [DNS resources - https://www.statdns.com/resources/](https://www.statdns.com/resources/)
 
-[DNS Performance tools - http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/](http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/)
+[DNS performance tools - http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/](http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/)
