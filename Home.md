@@ -23,8 +23,8 @@ Welcome to the ansible-role-unbound wiki!
 
 [OpenNIC - https://www.opennic.org/](https://www.opennic.org/)
 
-[dns-channel.info - https://dns-channel.github.io/](https://dns-channel.github.io/)
+[DNS resources (dns-channel.info) - https://dns-channel.github.io/](https://dns-channel.github.io/)
 
-[https://www.statdns.com/resources/](https://www.statdns.com/resources/)
+[DNS resources - https://www.statdns.com/resources/](https://www.statdns.com/resources/)
 
 [DNS Performance tools - http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/](http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/)
