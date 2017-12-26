@@ -9,22 +9,24 @@ Welcome to the ansible-role-unbound wiki!
 
 ### Helpful Links
 
-[Unbound Documentation - https://unbound.nlnetlabs.nl/documentation/index.html](https://unbound.nlnetlabs.nl/documentation/index.html)
+Unbound Documentation - [https://unbound.nlnetlabs.nl/documentation/index.html](https://unbound.nlnetlabs.nl/documentation/index.html)
 
-[howdns.works comic - https://howdns.works](https://howdns.works/)
+Unbound Mailing List - [https://unbound.nlnetlabs.nl/mailman/listinfo/unbound-users](https://unbound.nlnetlabs.nl/mailman/listinfo/unbound-users)
 
-[DNS Parameters - https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml](https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml)
+HowDNS.Works Comic - [https://howdns.works](https://howdns.works/)
 
-[DNS Protocol - http://www.networksorcery.com/enp/protocol/dns.htm](http://www.networksorcery.com/enp/protocol/dns.htm)
+DNS Parameters - [https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml](https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml)
 
-[The DNS Operations, Analysis and Research Center - https://www.dns-oarc.net/](https://www.dns-oarc.net/)
+DNS Protocol - [http://www.networksorcery.com/enp/protocol/dns.htm](http://www.networksorcery.com/enp/protocol/dns.htm)
 
-[Dns-Operations Maillist](https://lists.dns-oarc.net/mailman/listinfo/dns-operations)
+The DNS Operations, Analysis and Research Center - [https://www.dns-oarc.net/](https://www.dns-oarc.net/)
 
-[OpenNIC (an alternative Root) - https://www.opennic.org/](https://www.opennic.org/)
+Dns-Operations Mailing list - [https://lists.dns-oarc.net/mailman/listinfo/dns-operations](https://lists.dns-oarc.net/mailman/listinfo/dns-operations)
 
-[DNS info from #dns on freenode (dns-channel.info) - https://dns-channel.github.io/](https://dns-channel.github.io/)
+OpenNIC (an Alternative Root) - [https://www.opennic.org/](https://www.opennic.org/)
 
-[DNS resources - https://www.statdns.com/resources/](https://www.statdns.com/resources/)
+DNS Info from #dns on [freenode](https://freenode.net/) - [https://dns-channel.github.io/](https://dns-channel.github.io/) also [dns-channel.info](http://dns-channel.info/)
 
-[DNS performance tools - http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/](http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/)
+DNS Resources - [https://www.statdns.com/resources/](https://www.statdns.com/resources/)
+
+DNS Performance Tools - [http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/](http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/)
