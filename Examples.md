@@ -1,7 +1,7 @@
 # Contents
  * [Notes](#notes)
  * [Unbound as a recursive DNS resolver](#unbound-as-a-recursive-dns-resolver)
-   * [My Recommendation for open recursive servers](#My-Recommendation-for-open-recursive-servers)
+   * [My Recommendation for open recursive servers](#my-Recommendation-for-open-recursive-servers)
    * [DNS-over-TLS](#dns-over-tls)
  * [Unbound as a local DNS cache](#unbound-as-a-local-dns-cache)
 
@@ -65,7 +65,8 @@ unbound:
     # Turning on 127.0.0.0/8 would hinder many spam blocklists
     # as they use that. Adding ::ffff:0:0/96 stops IPv4-mapped
     # IPv6 addresses from bypassing the filter.
-    private_address:
+    ## Also see https://tools.ietf.org/html/rfc6761
+    private_address: 
       - 10.0.0.0/8 # private networks (RFC 1918)
       - 172.16.0.0/12
       - 192.168.0.0/16
