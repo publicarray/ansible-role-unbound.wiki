@@ -30,7 +30,8 @@ unbound:
     # so-reuseport: yes # if kernel supports it
     # so-rcvbuf: 4m # increase receive UDP buffer
     # so-sndbuf: 4m # increase send UDP buffer
-    # Don't send local queries out further, send NXDOMAIN instead, protect bad configured clients
+    # Don't send local queries out further, send NXDOMAIN instead, protect bad configured clients (rfc6761)
+    # RFC6761: https://tools.ietf.org/html/rfc6761
     # valid TLDs https://www.iana.org/domains/root/db
     # popular undelegated TLDs hitting L-root http://stats.dns.icann.org/hedgehog/
     # ^ http://stats.dns.icann.org/plotcache/L-Root/qtype_vs_othertld/2017-12-22T00:00-2017-12-28T23:59-all.html
