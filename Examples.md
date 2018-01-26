@@ -123,6 +123,36 @@ unbound:
 
 Refer to https://dnsprivacy.org/wiki/display/DP/Using+Unbound+as+a+DNS+Privacy+server for more information
 
+### Lets's Encrypt using Cloudflare to validate the domain  
+
+Certificate is issued with [asme.sh](https://github.com/Neilpang/acme.sh)
+
+```yml
+## Domain name
+unbound_tls_domain: example.com
+## Choose between self-signed or ACME (Let's Encrypt) issued certificate
+unbound_tls_cert_provider: acme
+## Automatically update acme.sh
+unbound_tls_acme_auto_upgrade: 1
+## Choose a domain validation method. For other DNS APIs please look at:
+## https://github.com/Neilpang/acme.sh/tree/master/dnsapi#how-to-use-dns-api
+unbound_tls_acme_mode: dns dns_cf
+unbound_tls_acme_dns_acc:
+  CF_Email: cloudflare-account@email.com
+  CF_Key: xxxxxxxx
+## Whether to use Lets's Encrypt staging server
+# unbound_tls_acme_staging: false
+## Force certificate re-issue (must be used when switching between staging and production)
+# unbound_tls_acme_force: false
+## For all available command options see: https://github.com/Neilpang/acme.sh/wiki/Options-and-Params
+# unbound_tls_acme_custom: --dnssleep 10
+unbound:
+  server:
+    # [same as above]
+```
+
+For other DNS APIs please look at: https://github.com/Neilpang/acme.sh/tree/master/dnsapi#how-to-use-dns-api
+
 <!--
 ## DNSCrypt
 
