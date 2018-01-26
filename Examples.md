@@ -126,7 +126,7 @@ Refer to https://dnsprivacy.org/wiki/display/DP/Using+Unbound+as+a+DNS+Privacy+s
 
 ### Lets's Encrypt using CloudFlare to validate the domain  
 
-Certificate is issued with [asme.sh](https://github.com/Neilpang/acme.sh)
+Certificates are issued with [asme.sh](https://github.com/Neilpang/acme.sh)
 
 ```yml
 ## Domain name
