@@ -3,6 +3,7 @@
  * [Unbound as a recursive DNS resolver](#unbound-as-a-recursive-dns-resolver)
    * [My Recommendation for open recursive servers](#my-Recommendation-for-open-recursive-servers)
    * [DNS-over-TLS](#dns-over-tls)
+     * [Lets's Encrypt using CloudFlare to validate the domain](#lets-s-encrypt-using-cloudflare-to-validate-the-domain)
  * [Unbound as a local DNS cache](#unbound-as-a-local-dns-cache)
 
 # Notes
@@ -123,7 +124,7 @@ unbound:
 
 Refer to https://dnsprivacy.org/wiki/display/DP/Using+Unbound+as+a+DNS+Privacy+server for more information
 
-### Lets's Encrypt using Cloudflare to validate the domain  
+### Lets's Encrypt using CloudFlare to validate the domain  
 
 Certificate is issued with [asme.sh](https://github.com/Neilpang/acme.sh)
 
