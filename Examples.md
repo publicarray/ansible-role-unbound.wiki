@@ -28,9 +28,9 @@ unbound:
     prefetch: yes
     prefetch_key: yes
     qname_minimisation: yes # only available in newer unbound versions
-    # so-reuseport: yes # if kernel supports it
-    # so-rcvbuf: 4m # increase receive UDP buffer
-    # so-sndbuf: 4m # increase send UDP buffer
+    # so_reuseport: yes # if kernel supports it
+    # so_rcvbuf: 4m # increase receive UDP buffer
+    # so_sndbuf: 4m # increase send UDP buffer
     # Don't send local queries out further, send NXDOMAIN instead, protect bad configured clients (rfc6761)
     # RFC6761: https://tools.ietf.org/html/rfc6761
     # valid TLDs https://www.iana.org/domains/root/db
@@ -82,19 +82,19 @@ unbound:
     # incoming_num_tcp: 100 # modify to suit
     # cache_min_ttl: 300 # modify to suit
     # infra_cache_numhosts: 50000 # modify to suit
-    # edns-buffer-size: 4096 # only modify if you have fragmentation reassembly problems
+    # edns_buffer_size: 4096 # only modify if you have fragmentation reassembly problems
     ### Security options - please read the documentation first -> https://unbound.net/documentation/unbound.conf.html
     ## unwanted_reply_threshold: 10000000 # try to clear poisoned cache, clears the rrset and message caches
     ## use_caps_for_id: yes # experimental - add more randomness, some servers don't handle this properly resulting in SERVFAIL
-    ## caps-whitelist: # domain whitelist for dns-0x20
+    ## caps_whitelist: # domain whitelist for dns-0x20
     ## harden_below_nxdomain: yes # stricter DNSSEC, may result in more validation failures
     ## harden_algo_downgrade: yes # stricter DNSSEC, may result in more validation failures
     ## harden_short_bufsize: yes # if suffering from DDoS this might reduce it, rejects queries
     ## harden_large_queries: yes # if suffering from DDoS this might reduce it, rejects queries
     ## ip_ratelimit: 100 # experimental - drop queries if X queries per second (qps) per ip is reached. useful for mitigating amplification attacks.
     ## ratelimit: 1000 # experimental - ratelimit queries send to nameservers, in qps, stops overloading a single server
-    ## ratelimit-for-domain: example.com 10 # ratelimit for a single domain
-    ## ratelimit-below-domain: example.com 10 # ratelimit for subdomains
+    ## ratelimit_for_domain: example.com 10 # ratelimit for a single domain
+    ## ratelimit_below_domain: example.com 10 # ratelimit for subdomains
 
 ```
 
@@ -107,7 +107,7 @@ unbound:
   server:
     # listen on all interfaces on port 853, answer queries from the local subnet.
     interface: [0.0.0.0@853, '::0@853']
-    access-control: 0.0.0.0/0 allow # This is for an open resolver. Change to your needs.
+    access_control: 0.0.0.0/0 allow # This is for an open resolver. Change to your needs.
     ssl_service_key: "private.key"
     ssl_service_pem: "certificate.pem"
     ssl_port: 853
