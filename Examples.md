@@ -8,7 +8,8 @@
 
 # Notes
 
-The examples assume that the [default variables](https://github.com/publicarray/ansible-role-unbound/blob/master/defaults/main.yml) are merged with the examples here. This can be done manually by copying the variables or automatically by setting `hash_behaviour = merge` in your `/ansible.conf`.
+~~The examples assume that the [default variables](https://github.com/publicarray/ansible-role-unbound/blob/master/defaults/main.yml) are merged with the examples here. This can be done manually by copying the variables or automatically by setting `hash_behaviour = merge` in your `/ansible.conf`.~~
+Since version 2.1.2 it is no longer needed. The role will now merge the default `_unbound_config:` with `unbound:` and with `unbound_host:`.
 
 I recommend setting the common variables in a `/group_vars/all` file and in `/group_vars/<your-group name>` for your specific group variables. For more details: [Ansible best practices](http://docs.ansible.com/ansible/latest/playbooks_best_practices.html#group-and-host-variables). Another tip, you can create multiple files in `/group_vars/all` e.g. `/group_vars/all/configs` and `/group_vars/all/secrets`.
 
