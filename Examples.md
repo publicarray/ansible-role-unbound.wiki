@@ -176,9 +176,9 @@ unbound:
     # serve_expired: yes 
     prefetch: yes
     prefetch_key: yes
-  forward-zone:  # https://gist.github.com/roge-/e7d926a3b3551a0f3769 https://gist.github.com/kometchtech/8c1b91ec427b264fbe97
+  forward_zone:  # https://gist.github.com/roge-/e7d926a3b3551a0f3769 https://gist.github.com/kometchtech/8c1b91ec427b264fbe97
     name: "."                 # https://public-dns.info/
-    forward-addr:
+    forward_addr:
       - 9.9.9.9               # Quad9(https://www.quad9.net/) - blocklist
       - 2620:fe::fe           # Quad9(https://www.quad9.net/) - blocklist
       - 9.9.9.10              # Quad9(https://www.quad9.net/) - no blocklist
