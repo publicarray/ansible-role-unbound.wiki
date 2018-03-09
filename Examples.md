@@ -47,7 +47,7 @@ unbound:
      # - onion. static # Tor Project configured by default
      # - test. static # reserved configured by default
       - i2p. static # I2P Anonymous Network
-      - glue. static # OpenNIC - disable if you support OpenNIC 
+      - glue. static # OpenNIC - disable if you run an OpenNIC server 
       - home. static 
       - zghjccbob3n0. static
       - dhcp. static
