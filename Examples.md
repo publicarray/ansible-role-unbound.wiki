@@ -64,13 +64,14 @@ unbound:
       - belkin. static
       - davolink. static
       - z. static
-    # These are addresses on your private network, 
+    # These are addresses on your private network, (used in DNS Rebinding attacks)
     # and are not allowed to be returned for public internet names.
     # Turning on 127.0.0.0/8 would hinder many spam blocklists
     # as they use that. Adding ::ffff:0:0/96 stops IPv4-mapped
     # IPv6 addresses from bypassing the filter.
     ## Also see https://tools.ietf.org/html/rfc6761
     private_address: 
+      - 127.0.0.0/8
       - 10.0.0.0/8 # private networks (RFC 1918)
       - 172.16.0.0/12
       - 192.168.0.0/16
