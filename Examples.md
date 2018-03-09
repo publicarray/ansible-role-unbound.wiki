@@ -22,6 +22,7 @@ unbound_optimise: true
 unbound_optimise_memory: 80 # modify to suit
 unbound:
   server:
+    so_reuseport: yes # check that your kernel has support
     hide_identity: yes
     hide_version: yes
     hide-trustanchor: yes # only available in later versions
