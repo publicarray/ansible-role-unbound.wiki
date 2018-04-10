@@ -25,9 +25,9 @@ unbound:
     so_reuseport: yes # check that your kernel has support
     hide_identity: yes
     hide_version: yes
-    hide-trustanchor: yes # only available in later versions
+    hide_trustanchor: yes # only available in later versions
     minimal_responses: yes
-    aggressive-nsec: yes # needs valid dnssec in authoritative zones to work
+    aggressive_nsec: yes # needs valid dnssec in authoritative zones to work
     prefetch: yes
     prefetch_key: yes
     qname_minimisation: yes # only available in newer unbound versions
