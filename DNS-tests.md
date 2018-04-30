@@ -29,6 +29,12 @@ https://rootcanary.org/test.html
 
 http://www.dnssec-failed.org/ This website should not resolve
 
+## [Sentinel KSK](https://datatracker.ietf.org/doc/draft-ietf-dnsop-kskroll-sentinel/) for DNSSEC Root Key Rollover
+
+http://www.ksk-test.net/
+
+http://www.bellis.me.uk/sentinel/
+
 ## Other
 
 https://www.dns-oarc.net/oarc/services/replysizetest
