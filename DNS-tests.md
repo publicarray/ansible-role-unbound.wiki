@@ -23,13 +23,13 @@ https://www.grc.com/dns/dns.htm
 
 https://dnssec.vs.uni-due.de
 
-http://0skar.cz/dns/en/
+http://0skar.cz/dns/en/ -> Wildcard domains DNSSEC
 
-https://rootcanary.org/test.html
+https://rootcanary.org/test.html -> Algorithm test
 
 http://www.dnssec-failed.org/ This website should not resolve
 
-## [Sentinel KSK](https://tools.ietf.org/html/draft-ietf-dnsop-kskroll-sentinel) for DNSSEC Root Key Rollover
+### [Sentinel KSK](https://tools.ietf.org/html/draft-ietf-dnsop-kskroll-sentinel) for DNSSEC Root Key Rollover
 
 http://www.ksk-test.net/
 
