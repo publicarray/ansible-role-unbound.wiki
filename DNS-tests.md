@@ -23,7 +23,7 @@ https://www.grc.com/dns/dns.htm
 
 https://dnssec.vs.uni-due.de
 
-http://0skar.cz/dns/en/ -> Wildcard domains DNSSEC
+http://0skar.cz/dns/en/ -> Wildcard domains
 
 https://rootcanary.org/test.html -> Algorithm test
 
