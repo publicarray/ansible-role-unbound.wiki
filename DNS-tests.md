@@ -29,7 +29,7 @@ https://rootcanary.org/test.html
 
 http://www.dnssec-failed.org/ This website should not resolve
 
-## [Sentinel KSK](https://tools.ietf.org/html/draft-ietf-dnsop-kskroll-sentinel-11) for DNSSEC Root Key Rollover
+## [Sentinel KSK](https://tools.ietf.org/html/draft-ietf-dnsop-kskroll-sentinel) for DNSSEC Root Key Rollover
 
 http://www.ksk-test.net/
 
