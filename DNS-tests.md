@@ -35,11 +35,33 @@ http://www.ksk-test.net/
 
 http://www.bellis.me.uk/sentinel/
 
-## Other
+## DNS Leak test
+
+https://www.dnsleaktest.com/
+
+```bash
+dig whoami.akamai.net +short
+dig resolver.dnscrypt.org +short
+dig txt resolver.dnscrypt.org +short
+dig whoami.ultradns.net +short
+dig whoami.fluffcomputing.com +short
+```
+
+## Reply Size Test
 
 https://www.dns-oarc.net/oarc/services/replysizetest
 
+```bash
+dig rs.dns-oarc.net TXT +short
+```
+
+## Check is server is open
+
 http://www.openresolver.com
+
+```bash
+dig amiopen.openresolvers.org TXT +short
+```
 
 <!--
 ### EDNS Client-Subnet test
