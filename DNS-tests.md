@@ -55,7 +55,7 @@ https://www.dns-oarc.net/oarc/services/replysizetest
 dig rs.dns-oarc.net TXT +short
 ```
 
-## Check is server is open
+## Check if the server is open
 
 http://www.openresolver.com
 
