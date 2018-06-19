@@ -37,6 +37,8 @@ http://test.kskroll.dnssec.lab.nic.cl/
 
 http://www.bellis.me.uk/sentinel/
 
+http://sentinel.research.icann.org/ Source Code: https://github.com/paulehoffman/sentinel-testbed
+
 ## DNS Leak test
 
 https://www.dnsleaktest.com/
