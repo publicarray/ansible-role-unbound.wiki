@@ -33,6 +33,8 @@ http://www.dnssec-failed.org/ This website should not resolve
 
 http://www.ksk-test.net/
 
+http://test.kskroll.dnssec.lab.nic.cl/
+
 http://www.bellis.me.uk/sentinel/
 
 ## DNS Leak test
