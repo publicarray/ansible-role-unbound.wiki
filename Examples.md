@@ -71,6 +71,7 @@ unbound:
     # as they use that. Adding ::ffff:0:0/96 stops IPv4-mapped
     # IPv6 addresses from bypassing the filter.
     ## Also see https://tools.ietf.org/html/rfc6761
+    ## https://www.iana.org/assignments/locally-served-dns-zones/locally-served-dns-zones.xhtml
     private_address: 
       - 127.0.0.0/8
       - 10.0.0.0/8 # private networks (RFC 1918)
