@@ -33,6 +33,8 @@ DNS Info from #dns on [freenode](https://freenode.net/) - [https://dns-channel.g
 
 DNS Resources - [https://www.statdns.com/resources/](https://www.statdns.com/resources/)
 
+Local DNS Zones - https://www.iana.org/assignments/locally-served-dns-zones/locally-served-dns-zones.xhtml
+
 DNS Performance Tools - [http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/](http://www.senki.org/network-operations-scaling/dns-latency-and-performance-test-tools/)
 
 Fusl's Looking Glass [https://mtr.sh/](https://mtr.sh/)
