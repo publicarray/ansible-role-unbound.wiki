@@ -45,8 +45,7 @@ https://www.dnsleaktest.com/
 
 ```bash
 dig whoami.akamai.net +short
-dig resolver.dnscrypt.org +short
-dig txt resolver.dnscrypt.org +short
+dig resolver.dnscrypt.info +short
 dig whoami.ultradns.net +short
 dig whoami.fluffcomputing.com +short
 ```
