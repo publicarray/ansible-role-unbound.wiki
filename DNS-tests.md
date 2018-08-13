@@ -45,18 +45,18 @@ https://www.dnsleaktest.com/
 
 ```bash
 dig whoami.akamai.net +short
-dig -t aaaa whoami.akamai.net
-dig o-o.myaddr.l.google.com -t txt
+dig -t aaaa whoami.akamai.net +short
+dig -t txt o-o.myaddr.l.google.com +short
 dig resolver.dnscrypt.info +short
 dig whoami.ultradns.net +short
 dig whoami.fluffcomputing.com +short
-dig -t txt whoami.v4.powerdns.org
-dig -t txt whoami.v6.powerdns.org
+dig -t txt whoami.v4.powerdns.org +short
+dig -t txt whoami.v6.powerdns.org +short
 # Other tests from https://www.dnswl.org/?p=330
-dig -t txt whoami-ecs.v4.powerdns.org
-dig -t txt whoami-ecs.v6.powerdns.org
-dig -t loc latlon.v4.powerdns.org
-dig -t txt amiblocked.dnswl.org
+dig -t txt whoami-ecs.v4.powerdns.org +short
+dig -t txt whoami-ecs.v6.powerdns.org +short
+dig -t loc latlon.v4.powerdns.org +short
+dig -t txt amiblocked.dnswl.org +short
 ```
 
 ## Reply Size Test
