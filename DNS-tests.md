@@ -60,6 +60,8 @@ dig -t txt amiblocked.dnswl.org +short
 ```
 ## DNS Rebind test
 
+https://www.grc.com/dns/benchmark.htm and https://www.grc.com/dns/benchmark.htm
+
 ```sh
 # These just reply IPs in the local network range
 dig net127.rebindtest.com +short
