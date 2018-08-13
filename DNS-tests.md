@@ -58,6 +58,40 @@ dig -t txt whoami-ecs.v6.powerdns.org +short
 dig -t loc latlon.v4.powerdns.org +short
 dig -t txt amiblocked.dnswl.org +short
 ```
+## DNS Rebind test
+
+```sh
+# These just reply IPs in the local network range
+dig net127.rebindtest.com +short
+dig net192.rebindtest.com +short
+dig net172.rebindtest.com +short
+dig net10.rebindtest.com +short
+dig AAAA net127.rebindtest.com +short
+dig AAAA net192.rebindtest.com +short
+dig AAAA net172.rebindtest.com +short
+dig AAAA net10.rebindtest.com +short
+```
+
+<!--
+dig net4.rebindtest.com +short
+dig AAAA net4.rebindtest.com +short
+-->
+
+https://github.com/taviso/rbndr and https://lock.cmpxchg8b.com/rebinder.html
+
+```sh
+# rbndr example
+dig 7f000001.c0a80001.rbndr.us +short
+```
+
+https://github.com/brannondorsey/whonow#whonow-dns-server
+
+```sh
+# whonow example
+dig A.127.0.0.1.1time.192.168.0.1.1time.repeat.rebind.network +short
+```
+
+http://rebind.network
 
 ## Reply Size Test
 
