@@ -38,7 +38,7 @@ unbound:
     # RFC6761: https://tools.ietf.org/html/rfc6761
     # valid TLDs https://www.iana.org/domains/root/db
     # popular undelegated TLDs hitting L-root http://stats.dns.icann.org/hedgehog/
-    # ^ http://stats.dns.icann.org/plotcache/L-Root/qtype_vs_othertld/2017-12-22T00:00-2017-12-28T23:59-all.html
+    # ^ https://seby.io/files/Lroot-undelegateTLDs-2018-09.png
     # ^ http://mm.icann.org/pipermail/gnso-newgtld-wg-wt4/2017-May/000070.html
     local_zone:
       - example. static # reserved
