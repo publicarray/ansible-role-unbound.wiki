@@ -8,7 +8,7 @@ https://www.grc.com/dns/dns.htm
 
 https://www.dns-oarc.net/oarc/services/dnsentropy
 
-```bash
+```sh
 $ dig +short porttest.dns-oarc.net TXT
 porttest.y.x.w.v.u.t.s.r.q.p.o.n.m.l.k.j.i.h.g.f.e.d.c.b.a.pt.dns-oarc.net.
 "45.76.113.31 is GREAT: 100 queries in 5.2 seconds from 100 ports with std dev 16846"
@@ -29,6 +29,14 @@ https://rootcanary.org/test.html -> Algorithm test
 
 http://www.dnssec-failed.org/ This website should not resolve
 
+## [QNAME minimisation](https://tools.ietf.org/html/rfc7816)
+
+```sh
+$ dig txt qnamemintest.internet.nl +short
+a.b.qnamemin-test.internet.nl.
+"HOORAY - QNAME minimisation is enabled on your resolver :)!"
+```
+
 ### [Sentinel KSK](https://tools.ietf.org/html/draft-ietf-dnsop-kskroll-sentinel) for DNSSEC Root Key Rollover
 
 http://www.ksk-test.net/
@@ -41,7 +49,8 @@ http://sentinel.research.icann.org/ Source Code: https://github.com/paulehoffman
 
 https://www.dnsleaktest.com/
 
-```bash
+```sh
+# You can use drill, kdig, dig or any other cool *dig tool
 dig whoami.akamai.net +short
 dig -t aaaa whoami.akamai.net +short
 dig -t txt o-o.myaddr.l.google.com +short
