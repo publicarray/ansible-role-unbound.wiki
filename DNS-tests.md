@@ -39,7 +39,7 @@ a.b.qnamemin-test.internet.nl.
 
 ### [Sentinel KSK](https://tools.ietf.org/html/draft-ietf-dnsop-kskroll-sentinel) for DNSSEC Root Key Rollover
 
-http://www.ksk-test.net/
+https://www.ksk-test.net/
 
 http://www.bellis.me.uk/sentinel/
 
