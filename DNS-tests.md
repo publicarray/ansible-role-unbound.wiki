@@ -186,11 +186,10 @@ example.com.        	1163	IN	A	93.184.216.34
 ### DNS-over-HTTPS (DoH)
 
 ```sh
-$ brew install curl
+# GET
+$ curl -H 'accept: application/dns-message' -v 'https://cloudflare-dns.com/dns-query?dns=q80BAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' | hexdump -C
 
-$ /usr/local/opt/curl/bin/curl --verbose -H 'Content-Type: application/dns-udpwireformat' -f 'https://cloudflare-dns.com/dns-query?ct&dns=AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' | hexdump -C
-
-$ /usr/local/opt/curl/bin/curl --verbose -H 'Content-Type: application/dns-udpwireformat' -H 'Host: doh.seby.io' -f 'https://45.76.113.31:8443/dns-query?ct&dns=AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' -k | hexdump -C
+$ curl -v -H 'Content-Type: application/dns-message' 'https://doh.seby.io:8443/dns-query?ct&dns=AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' | hexdump -C
 
 [...]
 00000000  00 00 81 a0 00 01 00 01  00 00 00 01 03 77 77 77  |.............www|
@@ -198,6 +197,9 @@ $ /usr/local/opt/curl/bin/curl --verbose -H 'Content-Type: application/dns-udpwi
 00000020  01 c0 0c 00 01 00 01 00  00 01 49 00 04 5d b8 d8  |..........I..]..|
 00000030  22 00 00 29 05 ac 00 00  00 00 00 00              |"..)........|
 0000003c
+
+# POST
+echo -n 'q80BAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' | base64 -D | curl -H 'content-type: application/dns-message' --data-binary @- https://cloudflare-dns.com/dns-query -o - | hexdump -C
 ```
 
 <!--
