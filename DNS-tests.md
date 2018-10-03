@@ -191,15 +191,16 @@ $ curl -H 'accept: application/dns-message' -v 'https://cloudflare-dns.com/dns-q
 
 $ curl -v -H 'Content-Type: application/dns-message' 'https://doh.seby.io:8443/dns-query?ct&dns=AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' | hexdump -C
 
-[...]
+# POST
+$ echo -n 'q80BAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' | base64 -D | curl -H 'content-type: application/dns-message' --data-binary @- https://cloudflare-dns.com/dns-query -o - | hexdump -C
+
+$ echo -n 'AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' | base64 -D | curl -H 'content-type: application/dns-message' --data-binary @- https://doh.seby.io:8443/dns-query -o - | hexdump -C
+
 00000000  00 00 81 a0 00 01 00 01  00 00 00 01 03 77 77 77  |.............www|
 00000010  07 65 78 61 6d 70 6c 65  03 63 6f 6d 00 00 01 00  |.example.com....|
 00000020  01 c0 0c 00 01 00 01 00  00 01 49 00 04 5d b8 d8  |..........I..]..|
 00000030  22 00 00 29 05 ac 00 00  00 00 00 00              |"..)........|
 0000003c
-
-# POST
-echo -n 'q80BAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' | base64 -D | curl -H 'content-type: application/dns-message' --data-binary @- https://cloudflare-dns.com/dns-query -o - | hexdump -C
 ```
 
 <!--
