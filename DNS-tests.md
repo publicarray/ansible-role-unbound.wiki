@@ -188,7 +188,7 @@ example.com.        	1163	IN	A	93.184.216.34
 ```sh
 $ brew install curl
 
-$ /usr/local/opt/curl/bin/curl --verbose -H 'Content-Type: application/dns-udpwireformat' -f 'https://cloudflare-dns.com/dns-query?ct&dns=AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' -k | hexdump -C
+$ /usr/local/opt/curl/bin/curl --verbose -H 'Content-Type: application/dns-udpwireformat' -f 'https://cloudflare-dns.com/dns-query?ct&dns=AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' | hexdump -C
 
 $ /usr/local/opt/curl/bin/curl --verbose -H 'Content-Type: application/dns-udpwireformat' -H 'Host: doh.seby.io' -f 'https://45.76.113.31:8443/dns-query?ct&dns=AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' -k | hexdump -C
 
