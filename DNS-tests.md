@@ -118,6 +118,88 @@ http://www.openresolver.com
 dig amiopen.openresolvers.org TXT +short
 ```
 
+## Test for encrypted protocols
+
+
+### DNS-over-TCP (DoT)
+
+```sh
+# kdig from knot dns: https://www.knot-dns.cz/docs/2.6/html/man_kdig.html
+$ kdig -d @45.76.113.31 -p853 +tls-ca +tls-host=dot.seby.io example.com
+;; DEBUG: Querying for owner(example.com.), class(1), type(1), server(45.76.113.31), port(853), protocol(TCP)
+;; DEBUG: TLS, imported 169 system certificates
+;; DEBUG: TLS, received certificate hierarchy:
+;; DEBUG:  #1, CN=doh.seby.io
+;; DEBUG:      SHA-256 PIN: Zo6lWnGmWBuhPToAq3GR8QFwRxRdFaLNgFlbS9Z8ALU=
+;; DEBUG:  #2, C=US,O=Let's Encrypt,CN=Let's Encrypt Authority X3
+;; DEBUG:      SHA-256 PIN: YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg=
+;; DEBUG: TLS, skipping certificate PIN check
+;; DEBUG: TLS, The certificate is trusted. 
+;; TLS session (TLS1.2)-(ECDHE-RSA-SECP256R1)-(AES-256-GCM)
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 42461
+;; Flags: qr rd ra; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 4096 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; example.com.        		IN	A
+
+;; ANSWER SECTION:
+example.com.        	81665	IN	A	93.184.216.34
+
+;; Received 56 B
+;; Time 2018-10-03 19:18:39 AEST
+;; From 45.76.113.31@853(TCP) in 37.6 ms
+```
+
+```sh
+$ kdig -d @1.1.1.1 +tls-ca +tls-host=cloudflare-dns.com example.com
+;; DEBUG: Querying for owner(example.com.), class(1), type(1), server(1.1.1.1), port(853), protocol(TCP)
+;; DEBUG: TLS, imported 169 system certificates
+;; DEBUG: TLS, received certificate hierarchy:
+;; DEBUG:  #1, C=US,ST=CA,L=San Francisco,O=Cloudflare\, Inc.,CN=*.cloudflare-dns.com
+;; DEBUG:      SHA-256 PIN: yioEpqeR4WtDwE9YxNVnCEkTxIjx6EEIwFSQW+lJsbc=
+;; DEBUG:  #2, C=US,O=DigiCert Inc,CN=DigiCert ECC Secure Server CA
+;; DEBUG:      SHA-256 PIN: PZXN3lRAy+8tBKk2Ox6F7jIlnzr2Yzmwqc3JnyfXoCw=
+;; DEBUG: TLS, skipping certificate PIN check
+;; DEBUG: TLS, The certificate is trusted. 
+;; TLS session (TLS1.2)-(ECDHE-ECDSA-SECP256R1)-(AES-256-GCM)
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 13230
+;; Flags: qr rd ra; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1452 B; ext-rcode: NOERROR
+;; PADDING: 408 B
+
+;; QUESTION SECTION:
+;; example.com.        		IN	A
+
+;; ANSWER SECTION:
+example.com.        	1163	IN	A	93.184.216.34
+
+;; Received 468 B
+;; Time 2018-10-03 19:19:47 AEST
+;; From 1.1.1.1@853(TCP) in 40.1 ms
+```
+
+### DNS-over-HTTPS (DoH)
+
+```sh
+$ brew install curl
+
+$ /usr/local/opt/curl/bin/curl --verbose -H 'Content-Type: application/dns-udpwireformat' -f 'https://cloudflare-dns.com/dns-query?ct&dns=AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' -k | hexdump -C
+
+$ /usr/local/opt/curl/bin/curl --verbose -H 'Content-Type: application/dns-udpwireformat' -H 'Host: doh.seby.io' -f 'https://45.76.113.31:8443/dns-query?ct&dns=AAABAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB' -k | hexdump -C
+
+[...]
+00000000  00 00 81 a0 00 01 00 01  00 00 00 01 03 77 77 77  |.............www|
+00000010  07 65 78 61 6d 70 6c 65  03 63 6f 6d 00 00 01 00  |.example.com....|
+00000020  01 c0 0c 00 01 00 01 00  00 01 49 00 04 5d b8 d8  |..........I..]..|
+00000030  22 00 00 29 05 ac 00 00  00 00 00 00              |"..)........|
+0000003c
+```
+
 <!--
 ### EDNS Client-Subnet test
 
