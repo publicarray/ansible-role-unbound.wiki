@@ -125,6 +125,7 @@ dig amiopen.openresolvers.org TXT +short
 
 ```sh
 # kdig from knot dns: https://www.knot-dns.cz/docs/2.6/html/man_kdig.html
+$ brew install knot
 $ kdig -d @45.76.113.31 -p853 +tls-ca +tls-host=dot.seby.io example.com
 ;; DEBUG: Querying for owner(example.com.), class(1), type(1), server(45.76.113.31), port(853), protocol(TCP)
 ;; DEBUG: TLS, imported 169 system certificates
